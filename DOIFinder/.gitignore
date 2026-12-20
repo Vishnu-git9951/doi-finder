@@ -1,0 +1,12 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Runtime uploads
+Uploads/*
+!Uploads/.gitkeep
